@@ -1,6 +1,6 @@
 # 🏢 WorkSpace Book — Gestion des Réservations de Salles et Équipements
 
-![Java][(https://shields.io](https://shields.io + /badge/ + Java-17%2F21-ED8B00?style=flat-square&logo=openjdk&logoColor=white))
+https://shields.io + /badge/ + Java-17%2F21-ED8B00?style=flat-square&logo=openjdk&logoColor=white
 ![Quarkus](https://shields.io)
 ![MySQL](https://shields.io)
 ![TailwindCSS](https://shields.io)
