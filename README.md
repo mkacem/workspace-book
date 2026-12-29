@@ -129,26 +129,6 @@ erDiagram
 * **MySQL 8.0+**
 * **Maven 3.8+** (ou utilisation du wrapper `./mvnw` inclus)
 
-### Étapes de lancement
-1. **Cloner le dépôt :**
-   ```bash
-   git clone https://github.com
-   cd workspace-book
-   ```
-
-2. **Créer la base de données MySQL :**
-   ```sql
-   CREATE DATABASE booking_system CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
-   ```
-
-3. **Configurer `src/main/resources/application.properties` :**
-   ```properties
-   quarkus.datasource.db-kind=mysql
-   quarkus.datasource.username=root
-   quarkus.datasource.password=votre_mot_de_passe
-   quarkus.datasource.jdbc.url=jdbc:mysql://localhost:3306/booking_system?useSSL=false&serverTimezone=UTC
-   quarkus.hibernate-orm.database.generation=update
-   ```
 
 4. **Démarrer l'application en mode développement :**
    ```bash
